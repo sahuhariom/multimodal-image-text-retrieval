@@ -1,2 +1,2 @@
 # multimodal-image-text-retrieval
-Multimodal image–text retrieval system using CLIP embeddings for fast and accurate semantic search.
+Transformer-based Image Captioning using EfficientNet and Flickr30k dataset, combining computer vision and NLP.
